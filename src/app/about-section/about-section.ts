@@ -145,7 +145,7 @@ interface FocusArea {
 
         <div class="section-container about-grid">
 
-          <figure class="portrait-wrap" appReveal revealAnimation="clip">
+          <figure class="portrait-wrap">
             <div class="portrait-frame">
               <img
                 src="/gwanga~2.jpg"
