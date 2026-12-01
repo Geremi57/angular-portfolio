@@ -88,7 +88,8 @@ import { RouterModule, Router } from '@angular/router';
           </a>
 
           <a
-            routerLink="/blog"
+            href="https://dev.to/geremi-me"
+            target="_blank"
             class="navbar-link"
             [class.active]="activeSection === 'blog'"
             (click)="setActiveSection('blog')"

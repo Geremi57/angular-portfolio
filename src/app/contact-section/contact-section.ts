@@ -18,240 +18,240 @@ import {
   selector: 'app-contact-section',
   standalone: true,
   imports: [CommonModule, FormsModule],
+  styleUrl: './contact-section.css',
   template: `
-    <section
-      id="contact"
-      class="relative py-20 p-1 md:py-28 bg-gradient-to-b from-blue-950 via-black to-gray-900 overflow-hidden"
-    >
-      <!-- Minimal Background Elements -->
-      <div class="absolute inset-0">
-        <!-- Subtle grid pattern -->
-        <div
-          class="absolute inset-0 opacity-5"
-          style="background-image: radial-gradient(circle at 1px 1px, rgba(59, 130, 246, 0.2) 1px, transparent 0);
-                 background-size: 40px 40px;"
-        ></div>
+   <section id="contact" class="contact-section">
+  <div class="contact-container">
 
-        <!-- Single glowing orb -->
-        <div
-          class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl opacity-10 animate-pulse"
-        ></div>
-      </div>
 
-      <div class="relative z-10 container mx-auto px-4">
-        <!-- Section Header - More compact -->
-        <div class="text-center mb-12" [@fadeInUp]>
-          <span class="text-blue-400 text-sm font-medium tracking-wider block mb-2"
-            >GET IN TOUCH</span
-          >
-          <h2 class="text-white text-3xl md:text-4xl font-bold mb-4">
-            Let's
-            <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">
-              Connect
-            </span>
-          </h2>
-          <p class="text-gray-400 max-w-2xl mx-auto">
-            Have a project in mind? I'm just a message away.
-          </p>
-        </div>
+<header class="contact-header" @fadeInUp>
 
-        <!-- Main Contact Card - Simplified layout -->
-        <div class="max-w-4xl mx-auto p-0">
-          <div
-            class="bg-gradient-to-br p-4 from-gray-900/90 to-blue-950/90 backdrop-blur-sm border border-blue-800/30 rounded-2xl overflow-hidden"
-            [@fadeInUp]="{ value: '', params: { delay: '0.1s' } }"
-          >
-            <div
-              class="grid md:grid-cols-5 m-4 divide-y md:divide-y-0 md:divide-x divide-blue-800/30"
-            >
-              <!-- Left Side - Contact Info (2 columns) -->
-              <div class="md:col-span-2 p-6 md:p-8">
-                <h3 class="text-lg font-semibold text-white mb-4">Contact Information</h3>
+<h2>Let's build something <span>meaningful.</span></h2>
+<p>
+Have an idea, an opportunity, or just want to talk tech?
+I'd like to hear from you.
+</p>
+</header>
 
-                <!-- Quick Contact Items -->
-                <div class="space-y-4 mb-6">
-                  <div class="flex items-center space-x-3 group">
-                    <div
-                      class="w-10 h-10 rounded-lg bg-blue-900/40 border border-blue-700/30 flex items-center justify-center group-hover:bg-blue-800/40 group-hover:border-blue-500/50 transition-all duration-300"
-                    >
-                      <i class="fas fa-envelope text-blue-400"></i>
-                    </div>
-                    <div>
-                      <p class="text-xs text-gray-500">Email</p>
-                      <a
-                        href="mailto:hello@johndeveloper.com"
-                        class="text-sm text-gray-300 hover:text-blue-400 transition-colors"
-                      >
-                        wangageremi725@gmail.com
-                      </a>
-                    </div>
-                  </div>
+<div class="contact-layout">
 
-                  <div class="flex items-center space-x-3 group">
-                    <div
-                      class="w-10 h-10 rounded-lg bg-blue-900/40 border border-blue-700/30 flex items-center justify-center group-hover:bg-blue-800/40 group-hover:border-blue-500/50 transition-all duration-300"
-                    >
-                      <i class="fas fa-phone text-blue-400"></i>
-                    </div>
-                    <div>
-                      <p class="text-xs text-gray-500">Phone</p>
-                      <a
-                        href="tel:+15551234567"
-                        class="text-sm text-gray-300 hover:text-blue-400 transition-colors"
-                      >
-                        +254742545572
-                      </a>
-                    </div>
-                  </div>
+<!-- Contact information -->
+<div class="contact-info" @fadeInUp>
+<div class="info-heading">
+<span class="info-index">01 / CONTACT</span>
+<h3>Let's start a conversation.</h3>
+<p>
+I'm always open to discussing software engineering,
+interesting projects and opportunities to collaborate.
+</p>
+</div>
 
-                  <div class="flex items-center space-x-3 group">
-                    <div
-                      class="w-10 h-10 rounded-lg bg-blue-900/40 border border-blue-700/30 flex items-center justify-center group-hover:bg-blue-800/40 group-hover:border-blue-500/50 transition-all duration-300"
-                    >
-                      <i class="fas fa-map-marker-alt text-blue-400"></i>
-                    </div>
-                    <div>
-                      <p class="text-xs text-gray-500">Location</p>
-                      <p class="text-sm text-gray-300">Kisumu, Kenya</p>
-                    </div>
-                  </div>
-                </div>
+<a href="mailto:wangageremi725@gmail.com" class="contact-method">
+<span class="method-icon">✉</span>
+<span class="method-content">
+<small>EMAIL ME</small>
+<strong>wangageremi725@gmail.com</strong>
+</span>
+</a>
 
-                <!-- Availability Badge -->
-                <div class="flex items-center space-x-2 mb-6">
-                  <div class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></div>
-                  <span class="text-xs text-green-400">Available for work</span>
-                </div>
+<div class="contact-method location-method">
+<span class="method-icon">⌖</span>
+<span class="method-content">
+<small>LOCATION</small>
+<strong>Kisumu, Kenya</strong>
+</span>
+</div>
 
-                <!-- Social Links - Compact -->
-                <div>
-                  <p class="text-xs text-gray-500 mb-2">Social</p>
-                  <div class="flex space-x-2">
-                    <a
-                      *ngFor="let social of socialLinks"
-                      [href]="social.link"
-                      target="_blank"
-                      class="w-8 h-8 rounded-lg bg-blue-900/30 border border-blue-700/30 flex items-center justify-center text-blue-300 hover:text-white hover:bg-blue-800/40 hover:border-blue-500/50 transition-all duration-300"
-                    >
-                      <i [class]="social.icon" class="text-sm"></i>
-                    </a>
-                  </div>
-                </div>
-              </div>
 
-              <!-- Right Side - Quick Message Form (3 columns) -->
-              <div class="md:col-span-3 p-6 md:p-8">
-                <h3 class="text-lg font-semibold text-white mb-4">Send a quick message</h3>
+<div class="social-area">
+<span class="social-label">FIND ME ELSEWHERE</span>
+<div class="social-links">
+<a
+*ngFor="let social of socialLinks"
+[href]="social.link"
+target="_blank"
+rel="noopener noreferrer"
+[attr.aria-label]="social.name"
+[title]="social.name"
+>
+<i [class]="social.icon"></i>
+</a>
+</div>
+</div>
+</div>
 
-                <!-- Form Status Messages -->
-                <div
-                  *ngIf="formStatus === 'success'"
-                  class="mb-4 p-3 bg-green-900/30 border border-green-700/30 rounded-lg text-sm text-green-300 flex items-center space-x-2"
-                >
-                  <i class="fas fa-check-circle"></i>
-                  <span>Message sent successfully!</span>
-                </div>
+<!-- Message form -->
+<div class="contact-form-panel" @fadeInUp>
+<div class="form-heading">
+<div>
+<span class="info-index">02 / YOUR MESSAGE</span>
+<h3>Send me a <span>message.</span></h3>
+</div>
+<span class="form-indicator"></span>
+</div>
 
-                <div
-                  *ngIf="formStatus === 'error'"
-                  class="mb-4 p-3 bg-red-900/30 border border-red-700/30 rounded-lg text-sm text-red-300 flex items-center space-x-2"
-                >
-                  <i class="fas fa-exclamation-triangle"></i>
-                  <span>Something went wrong. Try again?</span>
-                </div>
+<div *ngIf="formStatus === 'success'" class="form-status success">
+<span>✓</span>
+Message sent successfully!
+</div>
 
-                <form (ngSubmit)="submitForm()" class="space-y-4">
-                  <!-- Name & Email Row -->
-                  <div class="grid grid-cols-2 gap-3">
-                    <div>
-                      <input
-                        type="text"
-                        [(ngModel)]="formData.name"
-                        name="name"
-                        placeholder="Your name"
-                        class="w-full px-4 py-2.5 bg-gray-900/60 border border-blue-800/30 rounded-lg text-white text-sm placeholder-gray-500 focus:outline-none focus:border-blue-500/50 focus:ring-2 focus:ring-blue-500/20 transition-all"
-                      />
-                      <div *ngIf="formErrors.name" class="text-xs text-red-400 mt-1">
-                        {{ formErrors.name }}
-                      </div>
-                    </div>
-                    <div>
-                      <input
-                        type="email"
-                        [(ngModel)]="formData.email"
-                        name="email"
-                        placeholder="Email address"
-                        class="w-full px-4 py-2.5 bg-gray-900/60 border border-blue-800/30 rounded-lg text-white text-sm placeholder-gray-500 focus:outline-none focus:border-blue-500/50 focus:ring-2 focus:ring-blue-500/20 transition-all"
-                      />
-                      <div *ngIf="formErrors.email" class="text-xs text-red-400 mt-1">
-                        {{ formErrors.email }}
-                      </div>
-                    </div>
-                  </div>
+<div *ngIf="formStatus === 'error'" class="form-status error">
+Something went wrong. Please check your details and try again.
+</div>
 
-                  <!-- Subject -->
-                  <div>
-                    <input
-                      type="text"
-                      [(ngModel)]="formData.subject"
-                      name="subject"
-                      placeholder="What's this about?"
-                      class="w-full px-4 py-2.5 bg-gray-900/60 border border-blue-800/30 rounded-lg text-white text-sm placeholder-gray-500 focus:outline-none focus:border-blue-500/50 focus:ring-2 focus:ring-blue-500/20 transition-all"
-                    />
-                    <div *ngIf="formErrors.subject" class="text-xs text-red-400 mt-1">
-                      {{ formErrors.subject }}
-                    </div>
-                  </div>
+<form (ngSubmit)="submitForm()" class="contact-form">
+<div class="form-row">
+<div class="form-field">
+<label for="contact-name">Your name</label>
+<input
+id="contact-name"
+type="text"
+[(ngModel)]="formData.name"
+name="name"
+placeholder="John Doe"
+/>
+<small *ngIf="formErrors.name">{{ formErrors.name }}</small>
+</div>
 
-                  <!-- Message -->
-                  <div>
-                    <textarea
-                      [(ngModel)]="formData.message"
-                      name="message"
-                      rows="3"
-                      placeholder="Tell me about your project..."
-                      class="w-full px-4 py-2.5 bg-gray-900/60 border border-blue-800/30 rounded-lg text-white text-sm placeholder-gray-500 focus:outline-none focus:border-blue-500/50 focus:ring-2 focus:ring-blue-500/20 transition-all resize-none"
-                    ></textarea>
-                    <div *ngIf="formErrors.message" class="text-xs text-red-400 mt-1">
-                      {{ formErrors.message }}
-                    </div>
-                  </div>
+<div class="form-field">
+<label for="contact-email">Email address</label>
+<input
+id="contact-email"
+type="email"
+[(ngModel)]="formData.email"
+name="email"
+placeholder="john@example.com"
+/>
+<small *ngIf="formErrors.email">{{ formErrors.email }}</small>
+</div>
+</div>
 
-                  <!-- Submit Button -->
-                  <button
-                    type="submit"
-                    [disabled]="isSubmitting"
-                    class="w-full py-3 bg-gradient-to-r from-blue-600 to-cyan-500 rounded-lg text-white font-medium hover:from-blue-500 hover:to-cyan-400 transition-all duration-300 flex items-center justify-center space-x-2 group"
-                  >
-                    <span *ngIf="!isSubmitting">Send Message</span>
-                    <span *ngIf="isSubmitting">Sending...</span>
-                    <i
-                      *ngIf="!isSubmitting"
-                      class="fas fa-paper-plane text-sm group-hover:translate-x-1 transition-transform"
-                    ></i>
-                    <i *ngIf="isSubmitting" class="fas fa-spinner fa-spin"></i>
-                  </button>
-                </form>
-              </div>
-            </div>
-          </div>
+<div class="form-field">
+<label for="contact-subject">Subject</label>
+<input
+id="contact-subject"
+type="text"
+[(ngModel)]="formData.subject"
+name="subject"
+placeholder="What would you like to discuss?"
+/>
+<small *ngIf="formErrors.subject">{{ formErrors.subject }}</small>
+</div>
 
-          <!-- Quick Response Guarantee -->
-          <div
-            class="text-center mt-6 text-sm text-gray-500"
-            [@fadeInUp]="{ value: '', params: { delay: '0.2s' } }"
-          >
-            <i class="fas fa-bolt text-blue-400 mr-1"></i>
-            <span>Typically replies within 24 hours</span>
-          </div>
-        </div>
-      </div>
+<div class="form-field">
+<label for="contact-message">Message</label>
+<textarea
+id="contact-message"
+[(ngModel)]="formData.message"
+name="message"
+rows="5"
+placeholder="Tell me a little about it..."
+></textarea>
+<small *ngIf="formErrors.message">{{ formErrors.message }}</small>
+</div>
 
-      <!-- Minimal Decoration -->
-      <div
-        class="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-blue-500/30 to-transparent"
-      ></div>
-    </section>
+
+<!-- From Uiverse.io by mahiatlinux - https://uiverse.io/mahiatlinux/pretty-fox-61 -->
+<!-- MIT License, Copyright (c) marcelodolza (Marcelo Dolza), mahiatlinux (Maheswar Kumar) -->
+
+<button
+  type="submit"
+  class="contact-send-button"
+  [class.is-sent]="formStatus === 'success'"
+  [disabled]="isSubmitting"
+  [attr.aria-label]="
+    isSubmitting ? 'Sending message' :
+    formStatus === 'success' ? 'Message sent' :
+    'Send message'
+  "
+>
+  <div class="contact-send-outline"></div>
+
+  <div class="contact-send-state contact-send-default">
+    <div class="contact-send-icon">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        fill="none"
+        viewBox="0 0 24 24"
+        height="1em"
+        width="1em"
+      >
+        <path
+          fill="currentColor"
+          d="M14.2199 21.63C13.0399 21.63 11.3699 20.8 10.0499 16.83L9.32988 14.67L7.16988 13.95C3.20988 12.63 2.37988 10.96 2.37988 9.78001C2.37988 8.61001 3.20988 6.93001 7.16988 5.60001L15.6599 2.77001C17.7799 2.06001 19.5499 2.27001 20.6399 3.35001C21.7299 4.43001 21.9399 6.21001 21.2299 8.33001L18.3999 16.82C17.0699 20.8 15.3999 21.63 14.2199 21.63ZM7.63988 7.03001C4.85988 7.96001 3.86988 9.06001 3.86988 9.78001C3.86988 10.5 4.85988 11.6 7.63988 12.52L10.1599 13.36C10.3799 13.43 10.5599 13.61 10.6299 13.83L11.4699 16.35C12.3899 19.13 13.4999 20.12 14.2199 20.12C14.9399 20.12 16.0399 19.13 16.9699 16.35L19.7999 7.86001C20.3099 6.32001 20.2199 5.06001 19.5699 4.41001C18.9199 3.76001 17.6599 3.68001 16.1299 4.19001L7.63988 7.03001Z"
+        />
+        <path
+          fill="currentColor"
+          d="M10.11 14.4C9.92005 14.4 9.73005 14.33 9.58005 14.18C9.29005 13.89 9.29005 13.41 9.58005 13.12L13.16 9.53C13.45 9.24 13.93 9.24 14.22 9.53C14.51 9.82 14.51 10.3 14.22 10.59L10.64 14.18C10.5 14.33 10.3 14.4 10.11 14.4Z"
+        />
+      </svg>
+    </div>
+
+    <p>
+      <span style="--i:0">S</span>
+      <span style="--i:1">e</span>
+      <span style="--i:2">n</span>
+      <span style="--i:3">d</span>
+      <span style="--i:4"> </span>
+      <span style="--i:5">M</span>
+      <span style="--i:6">e</span>
+      <span style="--i:7">s</span>
+      <span style="--i:8">s</span>
+      <span style="--i:9">a</span>
+      <span style="--i:10">g</span>
+      <span style="--i:11">e</span>
+    </p>
+  </div>
+
+  <div class="contact-send-state contact-send-sent">
+    <div class="contact-send-icon">
+      <svg
+        stroke="currentColor"
+        stroke-width="0.5px"
+        width="1em"
+        height="1em"
+        viewBox="0 0 24 24"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M12 22.75C6.07 22.75 1.25 17.93 1.25 12C1.25 6.07 6.07 1.25 12 1.25C17.93 1.25 22.75 6.07 22.75 12C22.75 17.93 17.93 22.75 12 22.75ZM12 2.75C6.9 2.75 2.75 6.9 2.75 12C2.75 17.1 6.9 21.25 12 21.25C17.1 21.25 21.25 17.1 21.25 12C21.25 6.9 17.1 2.75 12 2.75Z"
+          fill="currentColor"
+        />
+        <path
+          d="M10.5795 15.5801C10.3795 15.5801 10.1895 15.5001 10.0495 15.3601L7.21945 12.5301C6.92945 12.2401 6.92945 11.7601 7.21945 11.4701C7.50945 11.1801 7.98945 11.1801 8.27945 11.4701L10.5795 13.7701L15.7195 8.6301C16.0095 8.3401 16.4895 8.3401 16.7795 8.6301L16.7795 8.6301C17.0695 8.9201 17.0695 9.4001 16.7795 9.6901L11.1095 15.3601C10.9695 15.5001 10.7795 15.5801 10.5795 15.5801Z"
+          fill="currentColor"
+        />
+      </svg>
+    </div>
+
+    <p>
+      <span style="--i:5">S</span>
+      <span style="--i:6">e</span>
+      <span style="--i:7">n</span>
+      <span style="--i:8">t</span>
+    </p>
+  </div>
+</button>
+
+
+
+
+</form>
+
+<p class="form-footnote">
+<span>↳</span> Your message goes directly to my inbox.
+</p>
+</div>
+</div>
+
+<footer class="contact-footer">
+<span>GEREMI WANGA</span>
+<span>LET'S MAKE SOMETHING GREAT.</span>
+</footer>
+
+  </div>
+</section>
   `,
   styles: [
     `
@@ -260,7 +260,7 @@ import {
       }
     `,
   ],
-  animations: [
+ animations: [
     trigger('fadeInUp', [
       transition(':enter', [
         style({ opacity: 0, transform: 'translateY(20px)' }),
@@ -335,10 +335,17 @@ export class ContactSectionComponent implements OnInit {
 
 
 
-  async submitForm() {
+async submitForm(): Promise<void> {
   if (this.isSubmitting) return;
 
-  if (!this.validateForm()) {
+  this.formStatus = 'idle';
+
+  if (!this.validateForm()) return;
+
+  const { serviceId, templateId, publicKey, toEmail } = environment.emailjs;
+
+  if (!serviceId?.trim() || !templateId?.trim() || !publicKey?.trim()) {
+    console.error('EmailJS is not configured. Check your environment settings.');
     this.formStatus = 'error';
     return;
   }
@@ -348,47 +355,33 @@ export class ContactSectionComponent implements OnInit {
 
   try {
     const templateParams = {
-      from_name: this.formData.name,
-      from_email: this.formData.email,
-      subject: this.formData.subject,
-      message: this.formData.message,
-      to_email: environment.emailjs.toEmail,
+      from_name: this.formData.name.trim(),
+      from_email: this.formData.email.trim(),
+      subject: this.formData.subject.trim(),
+      message: this.formData.message.trim(),
+      to_email: toEmail,
     };
 
-     const response = await emailjs.send(
-        environment.emailjs.serviceId, // Get from EmailJS
-        environment.emailjs.templateId, // Get from EmailJS
-        templateParams,
-        environment.emailjs.publicKey // Get from EmailJS
-      );
+    await emailjs.send(
+      serviceId,
+      templateId,
+      templateParams,
+      publicKey
+    );
 
-    if (response.status === 200) {
-      // Success - set status and reset form
-      console.log('success')
-      this.formStatus = 'success';
-      this.formData = { name: '', email: '', subject: '', message: '' };
-      
-      // Clear success message after 3 seconds
-      setTimeout(() => {
-        console.log('success')
-        this.formStatus = 'success';
-      }, 3000);
-    } else {
-      throw new Error('Email sending failed');
-    }
+    this.formStatus = 'success';
+    this.formData = {
+      name: '',
+      email: '',
+      subject: '',
+      message: '',
+    };
   } catch (error) {
     console.error('Error sending email:', error);
     this.formStatus = 'error';
-    
-    // Clear error message after 5 seconds
-    setTimeout(() => {
-      if (this.formStatus === 'error') {
-        this.formStatus = 'idle';
-      }
-    }, 5000);
   } finally {
-    // IMPORTANT: Always set isSubmitting to false when done
     this.isSubmitting = false;
   }
 }
+
 }

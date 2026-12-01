@@ -381,32 +381,39 @@
   padding-top: 16px;
 }
 
-.project-technologies {
+
+.project-technologies > .technology-badge {
+  padding: 0;
+  border: 1px solid rgba(148, 163, 184, 0.11);
+  border-radius: 7px;
+  background: rgba(255, 255, 255, 0.025);
+
   display: flex;
-  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
 
-  gap: 6px;
-
-  max-width: 70%;
+  width: 30px;
+  height: 30px;
+  flex: 0 0 30px;
 }
 
-.project-technologies span {
-  padding:
-    5px
-    8px;
+.project-technologies .technology-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
 
-  border:
-    1px solid
-    rgba(148, 163, 184, 0.11);
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
 
-  border-radius: 5px;
-
-  font-size: 9px;
-
-  color: #94a3b8;
-
-  background:
-    rgba(255, 255, 255, 0.025);
+.project-technologies .technology-icon svg {
+  display: block;
+  width: 16px;
+  height: 16px;
+  fill: #94a3b8;
 }
 
 .view-project {
@@ -876,10 +883,7 @@
     overflow: hidden;
   }
 
-  .project-technologies {
-    display: none;
-  }
-
+ 
   .project-links {
     top: 14px;
     right: 14px;
@@ -987,12 +991,13 @@
 }
 
 
+
 .project-technologies {
   display: flex;
   align-items: center;
-  gap: 10px;
   flex-wrap: wrap;
-  flex: 1;
+  gap: 8px;
+  max-width: 70%;
 }
  
 .technology-badge {
@@ -1033,13 +1038,6 @@
 }
 
 
-
-.project-technologies {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  max-width: 70%;
-}
 
 .technology-badge {
   position: relative;
@@ -1102,3 +1100,5 @@
   fill: currentColor;
   color: #94a3b8;
 }
+
+
