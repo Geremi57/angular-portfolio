@@ -1,0 +1,782 @@
+:host {
+  display: block;
+}
+
+
+.contact-section {
+position: relative;
+width: 100%;
+overflow: hidden;
+padding: 110px clamp(24px, 6vw, 110px) 35px;
+color: #f8fafc;
+background:
+radial-gradient(
+circle at 15% 45%,
+rgba(59, 130, 246, 0.055),
+transparent 32%
+),
+radial-gradient(
+circle at 85% 50%,
+rgba(6, 182, 212, 0.035),
+transparent 32%
+),
+#050914;
+}
+
+.contact-container {
+width: min(1180px, 100%);
+margin: 0 auto;
+}
+
+.contact-header {
+margin-bottom: 55px;
+}
+
+.section-eyebrow {
+display: flex;
+align-items: center;
+gap: 10px;
+color: #64748b;
+font-size: 11px;
+font-weight: 600;
+letter-spacing: 0.18em;
+}
+
+.section-eyebrow > span:first-child {
+width: 7px;
+height: 7px;
+border-radius: 50%;
+background: #3b82f6;
+}
+
+.eyebrow-line {
+width: 42px;
+height: 1px;
+background: rgba(96, 165, 250, 0.35);
+}
+
+.contact-header h2 {
+margin: 22px 0 12px;
+font-size: clamp(32px, 4vw, 48px);
+line-height: 1.15;
+letter-spacing: -0.045em;
+font-weight: 650;
+}
+
+.contact-header h2 span {
+color: #60a5fa;
+}
+
+.contact-header > p {
+max-width: 540px;
+color: #94a3b8;
+font-size: 14px;
+line-height: 1.8;
+}
+
+.contact-layout {
+display: grid;
+grid-template-columns: 0.85fr 1.15fr;
+gap: clamp(35px, 7vw, 100px);
+align-items: stretch;
+}
+
+.contact-info {
+display: flex;
+flex-direction: column;
+padding: 12px 0;
+}
+
+.info-index {
+display: block;
+margin-bottom: 18px;
+color: #64748b;
+font-family: 'Courier New', monospace;
+font-size: 10px;
+letter-spacing: 0.12em;
+}
+
+.info-heading h3,
+.form-heading h3 {
+margin: 0;
+color: #f8fafc;
+font-size: 23px;
+font-weight: 600;
+letter-spacing: -0.025em;
+}
+
+.info-heading > p {
+max-width: 370px;
+margin: 14px 0 30px;
+color: #94a3b8;
+font-size: 13px;
+line-height: 1.9;
+}
+
+.contact-method {
+display: flex;
+align-items: center;
+gap: 15px;
+min-height: 68px;
+padding: 12px 0;
+border-top: 1px solid rgba(148, 163, 184, 0.11);
+text-decoration: none;
+transition: border-color 180ms ease;
+}
+
+.contact-method:hover {
+border-color: rgba(96, 165, 250, 0.4);
+}
+
+.method-icon {
+display: flex;
+align-items: center;
+justify-content: center;
+width: 38px;
+height: 38px;
+flex-shrink: 0;
+border: 1px solid rgba(148, 163, 184, 0.11);
+border-radius: 9px;
+background: rgba(255, 255, 255, 0.025);
+color: #60a5fa;
+font-size: 19px;
+}
+
+.method-content {
+display: flex;
+flex: 1;
+flex-direction: column;
+gap: 5px;
+min-width: 0;
+}
+
+.method-content small,
+.social-label {
+color: #64748b;
+font-size: 9px;
+font-weight: 600;
+letter-spacing: 0.13em;
+}
+
+.method-content strong {
+overflow-wrap: anywhere;
+color: #cbd5e1;
+font-size: 12px;
+font-weight: 500;
+}
+
+.method-arrow {
+color: #64748b;
+transition: color 180ms ease, transform 180ms ease;
+}
+
+.contact-method:hover .method-arrow {
+color: #60a5fa;
+transform: translate(2px, -2px);
+}
+
+.availability {
+display: flex;
+align-items: center;
+gap: 9px;
+margin-top: 25px;
+color: #94a3b8;
+font-size: 11px;
+}
+
+.availability-dot {
+width: 7px;
+height: 7px;
+border-radius: 50%;
+background: #22c55e;
+box-shadow: 0 0 10px rgba(34, 197, 94, 0.3);
+}
+
+.social-area {
+margin-top: auto;
+padding-top: 40px;
+}
+
+.social-label {
+display: block;
+margin-bottom: 13px;
+}
+
+.social-links {
+display: flex;
+gap: 9px;
+}
+
+.social-links a {
+display: flex;
+align-items: center;
+justify-content: center;
+width: 36px;
+height: 36px;
+border: 1px solid rgba(148, 163, 184, 0.13);
+border-radius: 9px;
+background: rgba(255, 255, 255, 0.025);
+color: #94a3b8;
+font-size: 14px;
+text-decoration: none;
+transition: all 180ms ease;
+}
+
+.social-links a:hover {
+border-color: rgba(96, 165, 250, 0.4);
+background: rgba(59, 130, 246, 0.1);
+color: #60a5fa;
+transform: translateY(-2px);
+}
+
+/* Form panel */
+
+.contact-form-panel {
+padding: clamp(22px, 3vw, 36px);
+border: 1px solid rgba(148, 163, 184, 0.12);
+border-radius: 16px;
+background: linear-gradient(
+145deg,
+rgba(11, 18, 32, 0.96),
+rgba(7, 13, 24, 0.96)
+);
+box-shadow: 0 25px 65px rgba(0, 0, 0, 0.2);
+}
+
+.form-heading {
+display: flex;
+align-items: center;
+justify-content: space-between;
+margin-bottom: 28px;
+}
+
+.form-heading .info-index {
+margin-bottom: 10px;
+}
+
+.form-heading h3 {
+font-size: 20px;
+}
+
+.form-indicator {
+width: 8px;
+height: 8px;
+border-radius: 50%;
+background: #60a5fa;
+box-shadow: 0 0 12px rgba(96, 165, 250, 0.35);
+}
+
+.contact-form {
+display: flex;
+flex-direction: column;
+gap: 19px;
+}
+
+.form-row {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 15px;
+}
+
+.form-field {
+display: flex;
+flex-direction: column;
+gap: 8px;
+}
+
+.form-field label {
+color: #94a3b8;
+font-size: 11px;
+font-weight: 500;
+}
+
+.form-field input,
+.form-field textarea {
+width: 100%;
+border: 1px solid rgba(148, 163, 184, 0.13);
+border-radius: 8px;
+outline: none;
+background: rgba(5, 9, 20, 0.65);
+padding: 12px 14px;
+color: #f8fafc;
+font: inherit;
+font-size: 12px;
+transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.form-field input {
+min-height: 43px;
+}
+
+.form-field textarea {
+min-height: 120px;
+resize: vertical;
+line-height: 1.7;
+}
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+color: #475569;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+border-color: rgba(96, 165, 250, 0.55);
+box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.08);
+}
+
+.form-field small {
+color: #f87171;
+font-size: 10px;
+}
+
+.submit-button {
+display: flex;
+align-items: center;
+justify-content: space-between;
+width: 100%;
+min-height: 46px;
+padding: 0 17px;
+border: 1px solid rgba(96, 165, 250, 0.3);
+border-radius: 8px;
+background: rgba(59, 130, 246, 0.12);
+color: #bfdbfe;
+font-size: 12px;
+font-weight: 600;
+cursor: pointer;
+transition: all 180ms ease;
+}
+
+.submit-button:hover:not(:disabled) {
+border-color: rgba(96, 165, 250, 0.6);
+background: rgba(59, 130, 246, 0.2);
+color: #fff;
+}
+
+.submit-button:disabled {
+opacity: 0.55;
+cursor: wait;
+}
+
+.submit-arrow {
+font-size: 17px;
+transition: transform 180ms ease;
+}
+
+.submit-button:hover .submit-arrow {
+transform: translate(3px, -3px);
+}
+
+.form-status {
+margin-bottom: 18px;
+padding: 11px 13px;
+border-radius: 7px;
+font-size: 11px;
+}
+
+.form-status.success {
+border: 1px solid rgba(34, 197, 94, 0.2);
+background: rgba(34, 197, 94, 0.07);
+color: #86efac;
+}
+
+.form-status.error {
+border: 1px solid rgba(248, 113, 113, 0.2);
+background: rgba(248, 113, 113, 0.07);
+color: #fca5a5;
+}
+
+.form-footnote {
+margin: 17px 0 0;
+color: #64748b;
+font-size: 10px;
+}
+
+.form-footnote span {
+margin-right: 5px;
+color: #60a5fa;
+}
+
+.contact-footer {
+display: flex;
+justify-content: space-between;
+gap: 15px;
+margin-top: 75px;
+padding-top: 20px;
+border-top: 1px solid rgba(148, 163, 184, 0.1);
+color: #475569;
+font-family: 'Courier New', monospace;
+font-size: 9px;
+letter-spacing: 0.12em;
+}
+
+/* Responsive */
+
+@media (max-width: 760px) {
+.contact-section {
+padding: 85px 24px 30px;
+}
+
+.contact-header {
+margin-bottom: 38px;
+}
+
+.contact-layout {
+grid-template-columns: 1fr;
+gap: 38px;
+}
+
+.social-area {
+margin-top: 28px;
+padding-top: 0;
+}
+
+.contact-form-panel {
+padding: 23px;
+}
+
+.contact-footer {
+margin-top: 45px;
+}
+}
+
+@media (max-width: 480px) {
+.contact-section {
+padding-right: 18px;
+padding-left: 18px;
+}
+
+.form-row {
+grid-template-columns: 1fr;
+}
+
+.contact-header h2 {
+font-size: 34px;
+}
+
+.contact-footer {
+flex-direction: column;
+gap: 9px;
+}
+}
+
+
+/*
+ * From Uiverse.io by mahiatlinux - https://uiverse.io/mahiatlinux/pretty-fox-61
+ * MIT License, Copyright (c) marcelodolza (Marcelo Dolza), mahiatlinux (Maheswar Kumar)
+ */
+
+.contact-send-button {
+  --send-primary: #60a5fa;
+  --send-neutral-1: #0b1220;
+  --send-neutral-2: #070d18;
+  --send-radius: 10px;
+
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-width: 200px;
+  height: 54px;
+  padding: 15px;
+  border: none;
+  border-radius: var(--send-radius);
+  background: var(--send-neutral-1);
+  color: #f8fafc;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.3);
+  box-shadow:
+    0 0.5px 0.5px 1px rgba(0, 0, 0, 0.2),
+    0 10px 20px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.contact-send-button::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border: 2px solid transparent;
+  border-radius: var(--send-radius);
+  background:
+    linear-gradient(var(--send-neutral-1), var(--send-neutral-2)) padding-box,
+    linear-gradient(to bottom, rgba(96, 165, 250, 0.2), rgba(0, 0, 0, 0.45)) border-box;
+  transition: all 0.4s ease;
+}
+
+.contact-send-button::before {
+  content: "";
+  position: absolute;
+  inset: 6px;
+  z-index: 2;
+  border-radius: 8px;
+  background: linear-gradient(to top, var(--send-neutral-1), var(--send-neutral-2));
+  filter: blur(0.5px);
+  pointer-events: none;
+}
+
+.contact-send-button:hover:not(:disabled) {
+  transform: scale(1.02);
+  box-shadow:
+    0 0 1px 2px rgba(96, 165, 250, 0.2),
+    0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+.contact-send-button:hover:not(:disabled)::after {
+  transform: scale(1.04, 1.08);
+  box-shadow: inset 0 -1px 3px rgba(50, 50, 50, 1);
+}
+
+.contact-send-button:active:not(:disabled) {
+  transform: scale(1);
+}
+
+.contact-send-button:focus-visible {
+  outline: 2px solid #60a5fa;
+  outline-offset: 4px;
+}
+
+.contact-send-button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+  transform: none;
+}
+
+.contact-send-outline {
+  position: absolute;
+  inset: -2px -3px;
+  z-index: 1;
+  overflow: hidden;
+  border-radius: inherit;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.contact-send-outline::before {
+  content: "";
+  position: absolute;
+  inset: -100%;
+  background: conic-gradient(
+    from 180deg,
+    transparent 60%,
+    #60a5fa 80%,
+    transparent 100%
+  );
+  animation: contact-send-spin 2s linear infinite;
+  animation-play-state: paused;
+}
+
+.contact-send-button:hover .contact-send-outline {
+  opacity: 1;
+}
+
+.contact-send-button:hover .contact-send-outline::before {
+  animation-play-state: running;
+}
+
+@keyframes contact-send-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.contact-send-state {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  padding-left: 29px;
+}
+
+.contact-send-state p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+
+.contact-send-state p span {
+  display: block;
+  opacity: 0;
+  animation: contact-send-slide-down 0.8s ease forwards calc(var(--i) * 0.03s);
+}
+
+.contact-send-default span:nth-child(4) {
+  margin-right: 5px;
+}
+
+.contact-send-icon {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  transform: scale(1.25);
+  transition: all 0.3s ease;
+}
+
+.contact-send-icon svg {
+  width: 1.2em;
+  height: 1.2em;
+  overflow: visible;
+}
+
+.contact-send-default .contact-send-icon svg {
+  animation: contact-send-land 0.6s ease forwards;
+}
+
+.contact-send-button:hover:not(:disabled) .contact-send-default .contact-send-icon {
+  transform: rotate(45deg) scale(1.25);
+}
+
+.contact-send-button:hover:not(:disabled) .contact-send-default p span {
+  opacity: 1;
+  animation: contact-send-wave 0.5s ease forwards calc(var(--i) * 0.02s);
+}
+
+@keyframes contact-send-wave {
+  30% {
+    opacity: 1;
+    transform: translateY(4px);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-3px);
+    color: var(--send-primary);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes contact-send-slide-down {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px) translateX(5px) rotate(-90deg);
+    color: var(--send-primary);
+    filter: blur(5px);
+  }
+  30% {
+    opacity: 1;
+    transform: translateY(4px);
+    filter: blur(0);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes contact-send-land {
+  0% {
+    transform: translateX(-60px) translateY(30px) rotate(-50deg) scale(2);
+    opacity: 0;
+    filter: blur(3px);
+  }
+  100% {
+    transform: translate(0) rotate(0);
+    opacity: 1;
+    filter: blur(0);
+  }
+}
+
+/* Successful submission state */
+
+.contact-send-sent {
+  display: none;
+}
+
+.contact-send-sent .contact-send-icon svg {
+  transform: scale(1.25);
+  margin-right: 8px;
+}
+
+.contact-send-button.is-sent .contact-send-default {
+  position: absolute;
+}
+
+.contact-send-button.is-sent .contact-send-default .contact-send-icon svg {
+  animation: contact-send-take-off 0.8s linear forwards;
+}
+
+.contact-send-button.is-sent .contact-send-default p span {
+  animation: contact-send-disappear 0.6s ease forwards calc(var(--i) * 0.03s);
+}
+
+.contact-send-button.is-sent .contact-send-sent {
+  display: flex;
+}
+
+.contact-send-button.is-sent .contact-send-sent p span {
+  opacity: 0;
+  animation: contact-send-slide-down 0.8s ease forwards calc(var(--i) * 0.2s);
+}
+
+.contact-send-button.is-sent .contact-send-sent .contact-send-icon svg {
+  opacity: 0;
+  animation: contact-send-appear 1.2s ease forwards 0.8s;
+}
+
+@keyframes contact-send-take-off {
+  0% { opacity: 1; }
+  60% {
+    opacity: 1;
+    transform: translateX(70px) rotate(45deg) scale(2);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(160px) rotate(45deg) scale(0);
+  }
+}
+
+@keyframes contact-send-disappear {
+  to {
+    opacity: 0;
+    transform: translateX(5px) translateY(20px);
+    color: var(--send-primary);
+    filter: blur(5px);
+  }
+}
+
+@keyframes contact-send-appear {
+  0% {
+    opacity: 0;
+    transform: scale(4) rotate(-40deg);
+    color: var(--send-primary);
+    filter: blur(4px);
+  }
+  30% {
+    opacity: 1;
+    transform: scale(0.6);
+    filter: blur(1px);
+  }
+  50% {
+    transform: scale(1.2);
+    filter: blur(0);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-send-button,
+  .contact-send-button *,
+  .contact-send-button::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
