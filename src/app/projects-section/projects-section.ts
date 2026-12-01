@@ -58,7 +58,7 @@ interface Project {
         <div class="projects-sticky-stage">
           <header class="projects-header">
             <div class="section-eyebrow">
-              <span>03</span>
+              <span>05</span>
               <span>/</span>
               <span>Selected work</span>
             </div>
